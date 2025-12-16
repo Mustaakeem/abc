@@ -1,39 +1,24 @@
 import streamlit as st
-
-
-name = "moses the demon slayer"
+name = "mustakem"
 profile = "https://avatars.githubusercontent.com/u/207688352?v=4"
 description = "I am studying Gen AI fullstack developer"
-skills = ["HTML", "CSS", "JS", "TS"]
+skills = ["Demon Blood"]
 contact = [
     {"label": "Gmail", "link": "sivajanani07@gmail.com"},
     {"label": "LinkedIn", "link": "https://linkedin.com"},
     {"label": "Github", "link": "https://github.com"},
 ]
 
-description = "I am studying Gen AI fullstack developer"
-education = "BSc Computer Science"
-
-st.title("information")
+st.title("Profile")
 
 st.subheader("Basic Info")
-col1, col2 ,col3 = st.columns(3)
+col1, col2 = st.columns(2)
 
 with col1:
     st.write("Name:", name)
     st.write("Description:", description)
     st.write("Education:", education)
 with col2:
-    st.image(profile, width=150)
+    st.image(profile, width=150) 
 
-with col3:
-    st.title("about")
-    
-st.subheader("Skills")
 
-for skill in skills:
-    st.write(f"- {skill}")
-
-st.subheader("Contact")
-for c in contact:
-    st.markdown(f"- **{c['label']}**: [{c['link']}]({c['link']})")
