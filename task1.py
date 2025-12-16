@@ -1,13 +1,13 @@
 import streamlit as st
 
 
-name = "maha"
+name = "Praveen"
 
 description = "I am studying Gen AI fullstack developer"
 skills = [""]
 contact = [
-    {"label": "Gmail", "link": "stabifhjfhnbeno0@gmail.com"},
-    {"label": "LinkhfhjfedIn", "noo link": "https://linkedin.com"},
+    {"label": "Gmail", "link": "praveen@gmail.com"},
+    {"label": "Linked in", "noo link": "https://linkedin.com"},
     {"label": "Github", "link": "https://github.com"},
 ]
 
@@ -19,5 +19,3 @@ with col1:
 with col2:
     st.image(profile, width=150)
     st.video("https://youtu.be/e0Eo0D038rQ?si=V-FBZEU7F2D1JwNZ")
-
-
