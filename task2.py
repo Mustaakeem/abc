@@ -1,7 +1,7 @@
-from sentence_transformers import SentenceTransformer
-import numpy as np
+import streamlit as st
 
-a="hi"
+
+
 model = SentenceTransformer('all-MiniLM-L6-v2')
 
 def embedding(text):
