@@ -1,4 +1,10 @@
 print("Git commit test")
 print("Git")
 print("Git test")
+print("Git commit test2")
+print("Git2")
+print("Git test2")
+print("Git commit test3")
+print("Git3")
+print("Git test3")
 
