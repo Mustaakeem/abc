@@ -1,26 +1,46 @@
 import streamlit as st
-name = "mustakem"
-profile = "https://avatars.githubusercontent.com/u/207688352?v=4"
+
+
+name = "maha"
+
 description = "I am studying Gen AI fullstack developer"
-skills = ["Demon Blood art = flying power and laser eyes"]
+skills = [""]
 contact = [
-    {"label": "Gmail", "link": "sivajanani07@gmail.com"},
+    {"label": "Gmail", "link": "sivjanani07@gmail.com"},
+    {"label": "LinkedIn", "noo link": "https://linkedin.com"},
+    {"label": "Github", "link": "https://github.com"},
+]
+
+name = "Tiger"
+
+
+
+name = "Moses the demon slayer"
+profile = "https://avatars.githubusercontent.com/u/144410213?v=4"
+description = "I am studying Gen AI fullstack developer"
+skills = ["Water Breathing ","sun breathing","yorichi grand son"]
+contact = [
+    {"label": "Gmail", "link": "tanjiroMoses@gmail.com"},
     {"label": "LinkedIn", "link": "https://linkedin.com"},
     {"label": "Github", "link": "https://github.com"},
 ]
 
-st.write(skills)
-st.image(profile, width=500)
-st.title("Profile")
 
-st.subheader("Basic Info")
-col1, col2 = st.columns(2)
+name = "Saran"
+profile = "https://avatars.githubusercontent.com/u/144775786?v=4"
+
+
+
+
+
+
+st.title("Profile")
 
 with col1:
     st.write("Name:", name)
     st.write("Description:", description)
-    st.write("Education:", education)
 with col2:
     st.image(profile, width=150)
+    st.video("https://youtu.be/e0Eo0D038rQ?si=V-FBZEU7F2D1JwNZ")
 
 
