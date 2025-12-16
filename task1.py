@@ -1,9 +1,9 @@
 import streamlit as st
 
 
-name = "maha"
+name = "Saran"
 
-description = "I am studying Gen AI fullstack developer"
+description = "I am  Gen AI fullstack developer"
 skills = [""]
 contact = [
     {"label": "Gmail", "link": "stabifhjfhnbeno0@gmail.com"},
